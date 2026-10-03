@@ -21,6 +21,7 @@ This tool utilizes **AOB (Array of Bytes) scanning**, allowing it to dynamically
 
 | FL Studio Version | Build Number | Status |
 | :--- | :--- | :--- |
+| **26.1.7** | 5653 | ✅ Confirmed |
 | **26.1.6** | 5639 | ✅ Confirmed |
 | **26.1.4** | 5589 | ✅ Confirmed |
 | **26.1.2** | 5557 | ✅ Confirmed |
